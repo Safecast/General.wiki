@@ -1,6 +1,6 @@
 # Safecast Devices
 
-## Drivecast
+## Drivecast (mobile devices)
 ### bGeigie Nano
 The primary mobile workhorse for collecting radiation data.  
 Sensor: [LND 7314 2" Pancake](http://www.lndinc.com/products/16/)
@@ -16,4 +16,4 @@ Hardware Version v1.0r3
 Assembly Manual
 
 
-## Pointcast
+## Pointcast (static devices)
