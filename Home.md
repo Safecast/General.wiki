@@ -1,3 +1,3 @@
 Welcome to the Safecast General wiki!
 
-[SafecastDevices]
+[[Safecast Devices|safecast-devices]]
