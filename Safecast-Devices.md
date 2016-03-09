@@ -19,8 +19,6 @@ Info sheet - English | Japanese | German | Spanish | Hebrew
 [Nano Wiki](https://github.com/Safecast/bGeigieNanoKit/wiki/_pages)  
 [Upload Nano Log Files](http://api.safecast.org/)
 
-[all nano resources](http://nano.safecast.org/) - to be moved here
-
 Hardware Version v1.0r2  
 [Assembly Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/NANO-MANUAL)
 
