@@ -1,19 +1,33 @@
 # Safecast Devices
+Up to date resources for currently active Safecast devices.  
+Mailing Lists: Safecast Devices [Discussion Group](https://groups.google.com/forum/#!forum/safecast-devices) | [Announcement Only List](https://groups.google.com/forum/#!forum/safecast-bug)
 
 ## Drivecast (mobile devices)
 ### bGeigie Nano
 The primary mobile workhorse for collecting radiation data.  
 Sensor: [LND 7314 2" Pancake](http://www.lndinc.com/products/16/)
 
+[bGeigie How To Use video](https://vimeo.com/95469769)  
 Info sheet - English | Japanese | German | Spanish | Hebrew  
-User Manual  
+[User Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual) | [Nano Wiki](https://github.com/Safecast/bGeigieNanoKit/wiki/_pages)  
+[Order a kit](http://shop.kithub.cc/products/safecast-bgeigie-nano)  
+[Order a single PCB](http://dirtypcbs.com/view.php?share=11664&accesskey=3cad7d926b0b20df63cc1be1dfcf05a6)
+[Add bluetooth to your nano](http://blog.safecast.org/2016/01/bgeigie-bluetooth/)  
+[Latest PCB Files](https://github.com/Safecast/bGeigieNanoKit/tree/master/hardware/bGeigieNanoKit)  
+[Latest firmware](https://github.com/Safecast/bGeigieNanoKit/) | [OSX one click uploader](https://github.com/Safecast/bGeigieNanoKit/tree/master/mac_hex_uploader) | for PC use [XLoader](http://russemotto.com/xloader/)  
+[Templates for lasercut plates](https://github.com/Safecast/bGeigieNanoKit/tree/master/lasercut%20files)  
+[Nano Wiki](https://github.com/Safecast/bGeigieNanoKit/wiki/_pages)  
+[Upload Nano Log Files](http://api.safecast.org/)
+
 [all nano resources](http://nano.safecast.org/) - to be moved here
 
 Hardware Version v1.0r2  
-Assembly Manual
+[Assembly Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/NANO-MANUAL)
 
 Hardware Version v1.0r3  
 Assembly Manual
+
+### Onyx
 
 
 ## Pointcast (static devices)
