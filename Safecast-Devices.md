@@ -25,9 +25,9 @@ Hardware Version v1.0r2
 Hardware Version v1.0r3  
 Assembly Manual
 
-Experimental Versions
-+ bGeigieNano Teensy version
-+ bGeigeiNano ASCII only version 
+Experimental Versions:
++ bGeigieNano Teensy version (Teensy based and can use Arduino IDE)
++ bGeigieNano ASCII only version (lower memory requirements and can use Arduino IDE)
 
 
 ### Onyx
