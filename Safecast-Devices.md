@@ -25,6 +25,11 @@ Hardware Version v1.0r2
 Hardware Version v1.0r3  
 Assembly Manual
 
+Experimental Versions
+*bGeigieNano Teensy version
+*bGeigeiNano ASCII only version 
+
+
 ### Onyx
 
 
