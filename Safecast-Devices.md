@@ -4,8 +4,9 @@ Mailing Lists: Safecast Devices [Discussion Group](https://groups.google.com/for
 
 ## Drivecast (mobile devices)
 ### bGeigie Nano
-The primary mobile workhorse for collecting radiation data.  
-Sensor: [LND 7314 2" Pancake](http://www.lndinc.com/products/16/)
+The primary mobile workhorse for collecting radiation data. Arduino based. Kit format.  
+Sensor: [LND 7314 2" Pancake](http://www.lndinc.com/products/16/)  
+Bluetooth: Optional
 
 [bGeigie How To Use video](https://vimeo.com/95469769)  
 Info sheet - English | Japanese | German | Spanish | Hebrew  
@@ -27,6 +28,8 @@ Assembly Manual
 
 
 ### Onyx
-
+Designed by bunnie, manufactured by [International Medcom, Inc](https://medcom.com/product/onyx-radiation-detector/). A limited, numbered edition of these were sold in clear plastic cases through a kickstarter campaign. Retail production model comes in a black plastic housing.  
+Sensor: [LND 7314 2" Pancake](http://www.lndinc.com/products/16/)  
+Bluetooth: No
 
 ## Pointcast (static devices)
