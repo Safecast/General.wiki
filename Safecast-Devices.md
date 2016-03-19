@@ -9,7 +9,7 @@ Sensor: [LND 7314 2" Pancake](http://www.lndinc.com/products/16/)
 Bluetooth: Optional
 
 [bGeigie How To Use video](https://vimeo.com/95469769)  
-Info sheet - English | Japanese | German | Spanish | Hebrew  
+Info sheet - [English](http://www.mediafire.com/download/99qn613962nbbw2/bGeigie_document_English_v8_2015_09_25.pdf) | Japanese | German | Spanish | Hebrew  
 [User Manual](https://github.com/Safecast/bGeigieNanoKit/wiki/Nano-Operation-Manual) | [Nano Wiki](https://github.com/Safecast/bGeigieNanoKit/wiki/_pages)  
 [Order a kit](http://shop.kithub.cc/products/safecast-bgeigie-nano)  
 [Order a single PCB](http://dirtypcbs.com/view.php?share=11664&accesskey=3cad7d926b0b20df63cc1be1dfcf05a6)
