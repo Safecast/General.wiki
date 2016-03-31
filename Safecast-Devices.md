@@ -37,6 +37,7 @@ Bluetooth: No
 A fixed sensor device. Currently second generation and available in two version. One is Ethernet and other is 3G wireless. A third version(LoRaWAN) is in development. First generation is called nGeigie (ARDUINO UNO with custom shield). Development of firmware is ongoing. 
 * [Firmware Repository](https://github.com/Safecast/Pointcast/)
 * [Hosting Manual](https://github.com/Safecast/Pointcast/blob/master/docs/Pointcast%20for%20Hosting%20People%20EN.pdf)
+* [Hosting Manual Japanese](https://github.com/Safecast/Pointcast/blob/master/docs/About%20Pointcast%20for%20Hosting%20People%20JP.pdf)
 
 
   
