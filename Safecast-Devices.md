@@ -5,7 +5,7 @@ Mailing Lists: Safecast Devices [Discussion Group](https://groups.google.com/for
 ## Drivecast (mobile devices)
 ### bGeigie Nano
 The primary mobile workhorse for collecting radiation data. Arduino based. Kit format.  
-[Main Page] (http://blog.safecast.org/bgeigie-nano/)  
+[Main Page](http://blog.safecast.org/bgeigie-nano/)  
   
 Order Parts and Kits  
 [Order a bGeigie nano kit](http://shop.kithub.cc/products/safecast-bgeigie-nano)  
